@@ -29,6 +29,8 @@ cmake --build build --config Release
 Windows: `.\build\Release\calculator.exe`
 Linux: `./build/calculator`
 
+Tested only on Windows.
+
 ## Tests
 
 ```
