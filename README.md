@@ -20,7 +20,7 @@ It has `+ - * / % ^`, history, the last result in `ans`, and works in English an
 You need CMake and a C++ compiler (on Windows, Visual Studio with C++).
 
 ```
-git clone https://github.com/Luke3123/advanced-calculator.git
+git clone https://github.com/lukasscruzz/advanced-calculator.git
 cd advanced-calculator
 cmake -B build
 cmake --build build --config Release
